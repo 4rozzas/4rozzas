@@ -11,9 +11,13 @@ Uno a rotina fiscal à tecnologia para fazer o trabalho contábil render mais, c
 ✅ Painéis e dashboards para acompanhar carteira, prazos e indicadores  
 ✅ Processos repetitivos convertidos em fluxos automáticos
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos
 
-**Gestão Fiscal 360**: sistema de gestão tributária e financeira para escritórios contábeis, feito em TypeScript.
+| Projeto | O que faz | |
+|---|---|---|
+| 🔎 **[Auditor de NF-e](https://github.com/4rozzas/auditor-nfe)** | Lê XMLs de NF-e e aponta inconsistências: CFOP, NCM, alíquotas, duplicidade e saltos de numeração | [▶ Abrir](https://4rozzas.github.io/auditor-nfe/) |
+| 📅 **[Calendário Fiscal](https://github.com/4rozzas/calendario-fiscal)** | Gera as obrigações e os vencimentos do mês para cada empresa da carteira, ajustados para dias úteis | [▶ Abrir](https://4rozzas.github.io/calendario-fiscal/) |
+| 📊 **Gestão Fiscal 360** | Sistema de gestão tributária e financeira para escritórios contábeis (privado) | |
 
 ## 🛠️ Tecnologias
 
